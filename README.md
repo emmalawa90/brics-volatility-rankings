@@ -21,6 +21,7 @@ All scripts expect this folder to be the R working directory. Do not move files 
 ├── 10g_tables_43_44_49.R        AIC, parameter estimates, common overlap window (Tables 3, 4, 9)
 ├── 11_faba_revision.R           robustness analyses (Tables 4, 5, 11 to 19 and the DM tests)
 ├── run_paper.R                  runs everything in order
+├── make_figures.py              Figures 1 and 2 (Python, matplotlib)
 └── R_output/
     ├── forecasts_full.rds       test-sample forecasts of the nine models and the squared-return target
     ├── lstm_pred_XX_seedN.rds   LSTM forecasts by market and seed; lstm_pred_XX.rds is the median-QLIKE seed
@@ -29,6 +30,7 @@ All scripts expect this folder to be the R working directory. Do not move files 
     ├── table_4_5_msm.csv        Table 5
     ├── tables_46_49.rds         Tables 6 to 8
     ├── paper_tables/            Tables 2, 10 and 11 (outcome split)
+    ├── figures/                 Figures 1 and 2 (PNG, 300 dpi)
     ├── chapter_tables_10g/      Tables 3, 4 and 9
     └── faba_revision/           output of 11_faba_revision.R, with console_log.txt
 ```
@@ -41,17 +43,19 @@ Market codes: BR Brazil, RU Russia, IN India, CN China, SA South Africa.
 
 ## Obtaining the data
 
-The equity index and implied-volatility series come from Bloomberg and the Chicago Board Options Exchange, and the open, high and low prices from Investing.com. Their licences do not allow redistribution, so the two input files are not in this repository. The cleaned files are available from the authors on request, subject to the providers' terms.
+The series come from Bloomberg, Investing.com, the Moscow Exchange and the Chicago Board Options Exchange (table below). Their licences do not allow redistribution, so the two input files are not in this repository. The cleaned files are available from the authors on request, subject to the providers' terms.
 
 To rebuild them, download daily closing values for the series below and save two comma-separated files in this folder (or in a folder named `data_private` next to it; `run_paper.R` copies them across).
 
-| Market | Equity index | Implied volatility |
-|---|---|---|
-| Brazil (BR) | Ibovespa (IBOV Index) | VXEWZ (Cboe) |
-| Russia (RU) | RTS Index (RTSI$ Index) | RTSVX (Moscow Exchange) |
-| India (IN) | NIFTY 50 (NIFTY Index) | India VIX (NSE) |
-| China (CN) | CSI 300 | VXFXI (Cboe) |
-| South Africa (SA) | FTSE/JSE All Share (JALSH Index) | SAVI (JSE) |
+| Market | Equity index (identifier, source) | Implied volatility (identifier, source) | Local close |
+|---|---|---|---|
+| Brazil (BR) | Ibovespa (IBOV Index, Bloomberg) | VXEWZ (VXEWZ Index, Bloomberg; published by Cboe) | 17:00 or 18:00 São Paulo |
+| Russia (RU) | RTS Index (RTSI$ Index, Bloomberg) | RTSVX (RTSVX Index, Moscow Exchange) | 18:50 Moscow |
+| India (IN) | NIFTY 50 (NIFTY Index, Bloomberg) | India VIX (INVIXN Index, Investing.com) | 15:30 Mumbai |
+| China (CN) | CSI 300 (000300, Investing.com) | VXFXI (VXFXI Index, Bloomberg; published by Cboe) | 15:00 Shanghai |
+| South Africa (SA) | FTSE/JSE All Share (JALSH Index, Bloomberg) | SAVI (SAVIT40 Index, Investing.com) | 17:00 Johannesburg |
+
+VXEWZ and VXFXI are set at the United States close.
 
 **`brics_panel_clean.csv`**: one row per calendar date from 2006-12-29 to 2025-09-23, dates as `YYYY-MM-DD`, missing values left blank. Columns, in this order:
 
@@ -72,7 +76,7 @@ IN_open, IN_high, IN_low, IN_close, SA_open, SA_high, SA_low, SA_close,
 CN_open, CN_high, CN_low, CN_close
 ```
 
-We took these from Investing.com (CSI 300 from the same source as the closing prices). Blank any row whose high is below the open or close, or whose low is above them (three Russian and four South African rows in our data). In our data these closes match `XX_index` to within 0.1% on every matched test day; check this before running. Section J of `11_faba_revision.R` is skipped if the file is absent.
+We took these from Investing.com. Blank any row whose high is below the open or close, or whose low is above them (three Russian and four South African rows in our data). In our data these closes match `XX_index` to within 0.1% on every matched test day; check this before running. Section J of `11_faba_revision.R` is skipped if the file is absent.
 
 `00_setup.R` runs three validation gates when it loads the panel. If gate 3 (the leverage effect) fails, the panel is misaligned and nothing downstream can be trusted. The expected values are printed in the script.
 
@@ -136,6 +140,8 @@ Section S0 of `11_faba_revision.R` checks the saved QLIKE values against Table 7
 | 18 Switching rule and equal-weight average | `11` section E | `faba_revision/E_switching_*.csv` |
 | 19 Russia around the 2022 closure | `11` section H | `faba_revision/H_russia_feb_apr_2022.csv` |
 | 20 Data sources and alignment | `11` section H | `faba_revision/H_data_treatment_by_market.csv` |
+| Figure 1 Returns and test samples | `make_figures.py` | `figures/figure1_returns.png` |
+| Figure 2 Regime rank correlations | `make_figures.py` (from section D of `11`) | `figures/figure2_regimes.png` |
 | Diebold-Mariano tests in the text | `11` section B | `faba_revision/B_diebold_mariano.csv` |
 
 ## Notes
