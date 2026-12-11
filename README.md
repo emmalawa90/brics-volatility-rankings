@@ -53,7 +53,7 @@ To rebuild them, download daily closing values for the series below and save two
 | Russia (RU) | RTS Index (RTSI$ Index, Bloomberg) | RTSVX (RTSVX Index, Moscow Exchange) | 18:50 Moscow |
 | India (IN) | NIFTY 50 (NIFTY Index, Bloomberg) | India VIX (INVIXN Index, Investing.com) | 15:30 Mumbai |
 | China (CN) | CSI 300 (000300, Investing.com) | VXFXI (VXFXI Index, Bloomberg; published by Cboe) | 15:00 Shanghai |
-| South Africa (SA) | FTSE/JSE All Share (JALSH Index, Bloomberg) | SAVI (JSAVI Index, Bloomberg) | 17:00 Johannesburg |
+| South Africa (SA) | FTSE/JSE All Share (JALSH Index, Bloomberg) | SAVI (JSAVI, Investing.com) | 17:00 Johannesburg |
 
 VXEWZ and VXFXI are set at the United States close.
 
