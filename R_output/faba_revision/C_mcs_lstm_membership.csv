@@ -1,0 +1,41 @@
+"Market","Block","B","Statistic","p","InMCS"
+"Brazil","default",5000,"Tmax",0.0618,FALSE
+"Brazil","20",5000,"Tmax",0.0702,FALSE
+"Brazil","5",2000,"Tmax",0.0215,FALSE
+"Brazil","10",2000,"Tmax",0.029,FALSE
+"Brazil","40",2000,"Tmax",0.1295,TRUE
+"Brazil","20",2000,"TR",0.0445,FALSE
+"Brazil","20",1000,"Tmax",0.066,FALSE
+"Brazil","20",10000,"Tmax",0.0693,FALSE
+"Russia","default",5000,"Tmax",0.2276,TRUE
+"Russia","20",5000,"Tmax",0.2698,TRUE
+"Russia","5",2000,"Tmax",0.2355,TRUE
+"Russia","10",2000,"Tmax",0.2505,TRUE
+"Russia","40",2000,"Tmax",0.2785,TRUE
+"Russia","20",2000,"TR",0.1125,TRUE
+"Russia","20",1000,"Tmax",0.278,TRUE
+"Russia","20",10000,"Tmax",0.2666,TRUE
+"India","default",5000,"Tmax",0.0084,FALSE
+"India","20",5000,"Tmax",0.0368,FALSE
+"India","5",2000,"Tmax",0.014,FALSE
+"India","10",2000,"Tmax",0.017,FALSE
+"India","40",2000,"Tmax",0.058,FALSE
+"India","20",2000,"TR",5e-04,FALSE
+"India","20",1000,"Tmax",0.032,FALSE
+"India","20",10000,"Tmax",0.0396,FALSE
+"China","default",5000,"Tmax",0.9784,TRUE
+"China","20",5000,"Tmax",0.9768,TRUE
+"China","5",2000,"Tmax",0.975,TRUE
+"China","10",2000,"Tmax",0.979,TRUE
+"China","40",2000,"Tmax",0.983,TRUE
+"China","20",2000,"TR",0.9795,TRUE
+"China","20",1000,"Tmax",0.983,TRUE
+"China","20",10000,"Tmax",0.9793,TRUE
+"South Africa","default",5000,"Tmax",0.0028,FALSE
+"South Africa","20",5000,"Tmax",0.012,FALSE
+"South Africa","5",2000,"Tmax",0.0035,FALSE
+"South Africa","10",2000,"Tmax",0.0075,FALSE
+"South Africa","40",2000,"Tmax",0.016,FALSE
+"South Africa","20",2000,"TR",0.007,FALSE
+"South Africa","20",1000,"Tmax",0.016,FALSE
+"South Africa","20",10000,"Tmax",0.011,FALSE

@@ -1,0 +1,19 @@
+"Market","Model","Freq"
+"Brazil","EWMA(0.94)",393
+"Brazil","LSTM",113
+"Russia","EGARCH-IV",140
+"Russia","EWMA(0.94)",210
+"Russia","FIGARCH",8
+"Russia","MSM",74
+"India","EGARCH",7
+"India","EGARCH-IV",6
+"India","EWMA(0.94)",158
+"India","FIGARCH",41
+"India","GARCH(1,1)",46
+"India","MSM",248
+"China","LSTM",214
+"China","MSM",105
+"South Africa","EGARCH-IV",447
+"South Africa","EWMA(0.94)",63
+"South Africa","LSTM",4
+"South Africa","TGARCH",6

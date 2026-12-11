@@ -1,0 +1,104 @@
+
+########## J range-based proxy   [15:28:12] ##########
+  Brazil        matched 706 of 706 test days; mean proxy 0.711 vs mean r^2 0.947
+  Russia        matched 628 of 632 test days; mean proxy 6.839 vs mean r^2 8.825
+  India         matched 706 of 706 test days; mean proxy 0.623 vs mean r^2 0.599
+  China         matched 519 of 519 test days; mean proxy 1.444 vs mean r^2 1.678
+  South Africa  matched 718 of 720 test days; mean proxy 0.984 vs mean r^2 0.878
+       Market         Model QLIKE_RS Rank_RS QLIKE_Parkinson QLIKE_sq Rank_sq MCS_p_RS
+       Brazil    GARCH(1,1)   0.8154       7          0.8656   0.9911       7   0.0000
+       Brazil        EGARCH   0.7811       3          0.8334   0.9662       3   0.0000
+       Brazil     EGARCH-IV   0.7978       5          0.8503   0.9815       5   0.0000
+       Brazil        TGARCH   0.7982       6          0.8499   0.9799       4   0.0000
+       Brazil       FIGARCH   0.7457       2          0.8027   0.9494       2   0.0000
+       Brazil           MSM   0.8170       8          0.8674   0.9944       8   0.0000
+       Brazil          LSTM   0.7965       4          0.8517   0.9860       6   0.0000
+       Brazil    EWMA(0.94)   0.6444       1          0.7198   0.9183       1   1.0000
+       Brazil Unconditional   1.2160       9          1.2429   1.3085       9   0.0000
+       Russia    GARCH(1,1)   2.0443       1          2.1098   2.2116       4   1.0000
+       Russia        EGARCH   2.0602       4          2.1155   2.2099       3   0.9264
+       Russia     EGARCH-IV   2.0492       3          2.0857   2.1562       1   0.9878
+       Russia        TGARCH   2.0725       5          2.1287   2.2187       5   0.9244
+       Russia       FIGARCH   2.0460       2          2.1054   2.1826       2   0.9878
+       Russia           MSM   2.1054       7          2.1730   2.3472       7   0.9244
+       Russia          LSTM   2.1153       8          2.2109   2.3755       8   0.7980
+       Russia    EWMA(0.94)   2.0834       6          2.1495   2.2331       6   0.9244
+       Russia Unconditional   3.3392       9          3.4478   3.9807       9   0.1546
+        India    GARCH(1,1)   0.4513       2          0.4579   0.4207       2   0.8566
+        India        EGARCH   0.4846       7          0.4919   0.4766       7   0.7314
+        India     EGARCH-IV   0.4698       4          0.4686   0.4232       3   0.8566
+        India        TGARCH   0.4790       6          0.4857   0.4682       6   0.8566
+        India       FIGARCH   0.4675       3          0.4749   0.4451       5   0.8566
+        India           MSM   0.4428       1          0.4503   0.4198       1   1.0000
+        India          LSTM   0.6166       8          0.6190   0.5880       8   0.0110
+        India    EWMA(0.94)   0.4782       5          0.4853   0.4382       4   0.8566
+        India Unconditional   0.7043       9          0.7067   0.6842       9   0.0002
+        China    GARCH(1,1)   1.2761       4          1.3558   1.4782       3   0.6372
+        China        EGARCH   1.3064       6          1.3829   1.4909       5   0.1540
+        China     EGARCH-IV   1.3110       7          1.3867   1.4930       7   0.1414
+        China        TGARCH   1.3017       5          1.3796   1.4892       4   0.1868
+        China       FIGARCH   1.3169       8          1.3986   1.5094       8   0.5920
+        China           MSM   1.2371       1          1.3074   1.4264       1   1.0000
+        China          LSTM   1.2536       2          1.3206   1.4268       2   0.7466
+        China    EWMA(0.94)   1.2698       3          1.3556   1.4917       6   0.7466
+        China Unconditional   1.4344       9          1.4886   1.5443       9   0.0518
+ South Africa    GARCH(1,1)   0.9086       2          0.8377   0.8053       5   0.5614
+ South Africa        EGARCH   0.9427       6          0.8514   0.7650       3   0.4568
+ South Africa     EGARCH-IV   0.9254       4          0.8358   0.7513       1   0.5614
+ South Africa        TGARCH   0.9356       5          0.8454   0.7617       2   0.4568
+ South Africa       FIGARCH   0.9198       3          0.8493   0.8153       6   0.5614
+ South Africa           MSM   0.8974       1          0.8321   0.7938       4   1.0000
+ South Africa          LSTM   0.9588       8          0.9095   0.8825       8   0.4568
+ South Africa    EWMA(0.94)   0.9494       7          0.8693   0.8300       7   0.4034
+ South Africa Unconditional   0.9993       9          0.9480   0.9098       9   0.3830
+ MatchedDays
+         706
+         706
+         706
+         706
+         706
+         706
+         706
+         706
+         706
+         628
+         628
+         628
+         628
+         628
+         628
+         628
+         628
+         628
+         706
+         706
+         706
+         706
+         706
+         706
+         706
+         706
+         706
+         519
+         519
+         519
+         519
+         519
+         519
+         519
+         519
+         519
+         718
+         718
+         718
+         718
+         718
+         718
+         718
+         718
+         718
+  [J range-based proxy finished in 1.6 min]
+
+########## ALL DONE   [15:29:51] ##########
+Outputs in C:/Users/EmmanuelL.DUT/OneDrive - Durban University of Technology/UWC 2026/2026/final checks August 2026/R_output/faba_revision 
+Zip that folder and send it back.

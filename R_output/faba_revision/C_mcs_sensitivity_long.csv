@@ -1,0 +1,361 @@
+"Market","Block","B","Statistic","Setting","Model","p","InMCS"
+"Brazil","default",5000,"Tmax","thesis call (block length not passed)","GARCH(1,1)",4e-04,FALSE
+"Brazil","default",5000,"Tmax","thesis call (block length not passed)","EGARCH",0.0894,FALSE
+"Brazil","default",5000,"Tmax","thesis call (block length not passed)","EGARCH-IV",0.0618,FALSE
+"Brazil","default",5000,"Tmax","thesis call (block length not passed)","TGARCH",0.0584,FALSE
+"Brazil","default",5000,"Tmax","thesis call (block length not passed)","FIGARCH",0.0894,FALSE
+"Brazil","default",5000,"Tmax","thesis call (block length not passed)","MSM",0,FALSE
+"Brazil","default",5000,"Tmax","thesis call (block length not passed)","LSTM",0.0618,FALSE
+"Brazil","default",5000,"Tmax","thesis call (block length not passed)","EWMA(0.94)",1,TRUE
+"Brazil","default",5000,"Tmax","thesis call (block length not passed)","Unconditional",0,FALSE
+"Brazil","20",5000,"Tmax","block 20, as stated in the paper","GARCH(1,1)",0.002,FALSE
+"Brazil","20",5000,"Tmax","block 20, as stated in the paper","EGARCH",0.1044,TRUE
+"Brazil","20",5000,"Tmax","block 20, as stated in the paper","EGARCH-IV",0.0702,FALSE
+"Brazil","20",5000,"Tmax","block 20, as stated in the paper","TGARCH",0.0694,FALSE
+"Brazil","20",5000,"Tmax","block 20, as stated in the paper","FIGARCH",0.1044,TRUE
+"Brazil","20",5000,"Tmax","block 20, as stated in the paper","MSM",2e-04,FALSE
+"Brazil","20",5000,"Tmax","block 20, as stated in the paper","LSTM",0.0702,FALSE
+"Brazil","20",5000,"Tmax","block 20, as stated in the paper","EWMA(0.94)",1,TRUE
+"Brazil","20",5000,"Tmax","block 20, as stated in the paper","Unconditional",0,FALSE
+"Brazil","5",2000,"Tmax","block sensitivity","GARCH(1,1)",5e-04,FALSE
+"Brazil","5",2000,"Tmax","block sensitivity","EGARCH",0.054,FALSE
+"Brazil","5",2000,"Tmax","block sensitivity","EGARCH-IV",0.0215,FALSE
+"Brazil","5",2000,"Tmax","block sensitivity","TGARCH",0.0215,FALSE
+"Brazil","5",2000,"Tmax","block sensitivity","FIGARCH",0.054,FALSE
+"Brazil","5",2000,"Tmax","block sensitivity","MSM",0,FALSE
+"Brazil","5",2000,"Tmax","block sensitivity","LSTM",0.0215,FALSE
+"Brazil","5",2000,"Tmax","block sensitivity","EWMA(0.94)",1,TRUE
+"Brazil","5",2000,"Tmax","block sensitivity","Unconditional",0,FALSE
+"Brazil","10",2000,"Tmax","block sensitivity","GARCH(1,1)",5e-04,FALSE
+"Brazil","10",2000,"Tmax","block sensitivity","EGARCH",0.064,FALSE
+"Brazil","10",2000,"Tmax","block sensitivity","EGARCH-IV",0.029,FALSE
+"Brazil","10",2000,"Tmax","block sensitivity","TGARCH",0.027,FALSE
+"Brazil","10",2000,"Tmax","block sensitivity","FIGARCH",0.064,FALSE
+"Brazil","10",2000,"Tmax","block sensitivity","MSM",0,FALSE
+"Brazil","10",2000,"Tmax","block sensitivity","LSTM",0.029,FALSE
+"Brazil","10",2000,"Tmax","block sensitivity","EWMA(0.94)",1,TRUE
+"Brazil","10",2000,"Tmax","block sensitivity","Unconditional",0,FALSE
+"Brazil","40",2000,"Tmax","block sensitivity","GARCH(1,1)",0.0015,FALSE
+"Brazil","40",2000,"Tmax","block sensitivity","EGARCH",0.1395,TRUE
+"Brazil","40",2000,"Tmax","block sensitivity","EGARCH-IV",0.1295,TRUE
+"Brazil","40",2000,"Tmax","block sensitivity","TGARCH",0.112,TRUE
+"Brazil","40",2000,"Tmax","block sensitivity","FIGARCH",0.1395,TRUE
+"Brazil","40",2000,"Tmax","block sensitivity","MSM",5e-04,FALSE
+"Brazil","40",2000,"Tmax","block sensitivity","LSTM",0.1295,TRUE
+"Brazil","40",2000,"Tmax","block sensitivity","EWMA(0.94)",1,TRUE
+"Brazil","40",2000,"Tmax","block sensitivity","Unconditional",0,FALSE
+"Brazil","20",2000,"TR","range statistic","GARCH(1,1)",0.004,FALSE
+"Brazil","20",2000,"TR","range statistic","EGARCH",0.0445,FALSE
+"Brazil","20",2000,"TR","range statistic","EGARCH-IV",0.0445,FALSE
+"Brazil","20",2000,"TR","range statistic","TGARCH",0,FALSE
+"Brazil","20",2000,"TR","range statistic","FIGARCH",0.0445,FALSE
+"Brazil","20",2000,"TR","range statistic","MSM",0,FALSE
+"Brazil","20",2000,"TR","range statistic","LSTM",0.0445,FALSE
+"Brazil","20",2000,"TR","range statistic","EWMA(0.94)",1,TRUE
+"Brazil","20",2000,"TR","range statistic","Unconditional",0,FALSE
+"Brazil","20",1000,"Tmax","replication sensitivity","GARCH(1,1)",0.001,FALSE
+"Brazil","20",1000,"Tmax","replication sensitivity","EGARCH",0.108,TRUE
+"Brazil","20",1000,"Tmax","replication sensitivity","EGARCH-IV",0.066,FALSE
+"Brazil","20",1000,"Tmax","replication sensitivity","TGARCH",0.064,FALSE
+"Brazil","20",1000,"Tmax","replication sensitivity","FIGARCH",0.108,TRUE
+"Brazil","20",1000,"Tmax","replication sensitivity","MSM",0,FALSE
+"Brazil","20",1000,"Tmax","replication sensitivity","LSTM",0.066,FALSE
+"Brazil","20",1000,"Tmax","replication sensitivity","EWMA(0.94)",1,TRUE
+"Brazil","20",1000,"Tmax","replication sensitivity","Unconditional",0,FALSE
+"Brazil","20",10000,"Tmax","replication sensitivity","GARCH(1,1)",0.0013,FALSE
+"Brazil","20",10000,"Tmax","replication sensitivity","EGARCH",0.1059,TRUE
+"Brazil","20",10000,"Tmax","replication sensitivity","EGARCH-IV",0.0693,FALSE
+"Brazil","20",10000,"Tmax","replication sensitivity","TGARCH",0.0693,FALSE
+"Brazil","20",10000,"Tmax","replication sensitivity","FIGARCH",0.1059,TRUE
+"Brazil","20",10000,"Tmax","replication sensitivity","MSM",5e-04,FALSE
+"Brazil","20",10000,"Tmax","replication sensitivity","LSTM",0.0693,FALSE
+"Brazil","20",10000,"Tmax","replication sensitivity","EWMA(0.94)",1,TRUE
+"Brazil","20",10000,"Tmax","replication sensitivity","Unconditional",0,FALSE
+"Russia","default",5000,"Tmax","thesis call (block length not passed)","GARCH(1,1)",0.7114,TRUE
+"Russia","default",5000,"Tmax","thesis call (block length not passed)","EGARCH",0.7818,TRUE
+"Russia","default",5000,"Tmax","thesis call (block length not passed)","EGARCH-IV",1,TRUE
+"Russia","default",5000,"Tmax","thesis call (block length not passed)","TGARCH",0.7114,TRUE
+"Russia","default",5000,"Tmax","thesis call (block length not passed)","FIGARCH",0.7818,TRUE
+"Russia","default",5000,"Tmax","thesis call (block length not passed)","MSM",0.7114,TRUE
+"Russia","default",5000,"Tmax","thesis call (block length not passed)","LSTM",0.2276,TRUE
+"Russia","default",5000,"Tmax","thesis call (block length not passed)","EWMA(0.94)",0.7114,TRUE
+"Russia","default",5000,"Tmax","thesis call (block length not passed)","Unconditional",0.2276,TRUE
+"Russia","20",5000,"Tmax","block 20, as stated in the paper","GARCH(1,1)",0.7294,TRUE
+"Russia","20",5000,"Tmax","block 20, as stated in the paper","EGARCH",0.788,TRUE
+"Russia","20",5000,"Tmax","block 20, as stated in the paper","EGARCH-IV",1,TRUE
+"Russia","20",5000,"Tmax","block 20, as stated in the paper","TGARCH",0.7294,TRUE
+"Russia","20",5000,"Tmax","block 20, as stated in the paper","FIGARCH",0.788,TRUE
+"Russia","20",5000,"Tmax","block 20, as stated in the paper","MSM",0.7294,TRUE
+"Russia","20",5000,"Tmax","block 20, as stated in the paper","LSTM",0.2698,TRUE
+"Russia","20",5000,"Tmax","block 20, as stated in the paper","EWMA(0.94)",0.7294,TRUE
+"Russia","20",5000,"Tmax","block 20, as stated in the paper","Unconditional",0.2698,TRUE
+"Russia","5",2000,"Tmax","block sensitivity","GARCH(1,1)",0.726,TRUE
+"Russia","5",2000,"Tmax","block sensitivity","EGARCH",0.7825,TRUE
+"Russia","5",2000,"Tmax","block sensitivity","EGARCH-IV",1,TRUE
+"Russia","5",2000,"Tmax","block sensitivity","TGARCH",0.726,TRUE
+"Russia","5",2000,"Tmax","block sensitivity","FIGARCH",0.7825,TRUE
+"Russia","5",2000,"Tmax","block sensitivity","MSM",0.726,TRUE
+"Russia","5",2000,"Tmax","block sensitivity","LSTM",0.2355,TRUE
+"Russia","5",2000,"Tmax","block sensitivity","EWMA(0.94)",0.726,TRUE
+"Russia","5",2000,"Tmax","block sensitivity","Unconditional",0.2355,TRUE
+"Russia","10",2000,"Tmax","block sensitivity","GARCH(1,1)",0.7395,TRUE
+"Russia","10",2000,"Tmax","block sensitivity","EGARCH",0.7865,TRUE
+"Russia","10",2000,"Tmax","block sensitivity","EGARCH-IV",1,TRUE
+"Russia","10",2000,"Tmax","block sensitivity","TGARCH",0.7395,TRUE
+"Russia","10",2000,"Tmax","block sensitivity","FIGARCH",0.7865,TRUE
+"Russia","10",2000,"Tmax","block sensitivity","MSM",0.7395,TRUE
+"Russia","10",2000,"Tmax","block sensitivity","LSTM",0.2505,TRUE
+"Russia","10",2000,"Tmax","block sensitivity","EWMA(0.94)",0.7395,TRUE
+"Russia","10",2000,"Tmax","block sensitivity","Unconditional",0.2505,TRUE
+"Russia","40",2000,"Tmax","block sensitivity","GARCH(1,1)",0.724,TRUE
+"Russia","40",2000,"Tmax","block sensitivity","EGARCH",0.7705,TRUE
+"Russia","40",2000,"Tmax","block sensitivity","EGARCH-IV",1,TRUE
+"Russia","40",2000,"Tmax","block sensitivity","TGARCH",0.724,TRUE
+"Russia","40",2000,"Tmax","block sensitivity","FIGARCH",0.7705,TRUE
+"Russia","40",2000,"Tmax","block sensitivity","MSM",0.724,TRUE
+"Russia","40",2000,"Tmax","block sensitivity","LSTM",0.2785,TRUE
+"Russia","40",2000,"Tmax","block sensitivity","EWMA(0.94)",0.724,TRUE
+"Russia","40",2000,"Tmax","block sensitivity","Unconditional",0.2785,TRUE
+"Russia","20",2000,"TR","range statistic","GARCH(1,1)",0.737,TRUE
+"Russia","20",2000,"TR","range statistic","EGARCH",0.8265,TRUE
+"Russia","20",2000,"TR","range statistic","EGARCH-IV",1,TRUE
+"Russia","20",2000,"TR","range statistic","TGARCH",0.632,TRUE
+"Russia","20",2000,"TR","range statistic","FIGARCH",0.8265,TRUE
+"Russia","20",2000,"TR","range statistic","MSM",0.737,TRUE
+"Russia","20",2000,"TR","range statistic","LSTM",0.1125,TRUE
+"Russia","20",2000,"TR","range statistic","EWMA(0.94)",0.632,TRUE
+"Russia","20",2000,"TR","range statistic","Unconditional",0.6195,TRUE
+"Russia","20",1000,"Tmax","replication sensitivity","GARCH(1,1)",0.733,TRUE
+"Russia","20",1000,"Tmax","replication sensitivity","EGARCH",0.784,TRUE
+"Russia","20",1000,"Tmax","replication sensitivity","EGARCH-IV",1,TRUE
+"Russia","20",1000,"Tmax","replication sensitivity","TGARCH",0.733,TRUE
+"Russia","20",1000,"Tmax","replication sensitivity","FIGARCH",0.784,TRUE
+"Russia","20",1000,"Tmax","replication sensitivity","MSM",0.733,TRUE
+"Russia","20",1000,"Tmax","replication sensitivity","LSTM",0.278,TRUE
+"Russia","20",1000,"Tmax","replication sensitivity","EWMA(0.94)",0.733,TRUE
+"Russia","20",1000,"Tmax","replication sensitivity","Unconditional",0.278,TRUE
+"Russia","20",10000,"Tmax","replication sensitivity","GARCH(1,1)",0.7346,TRUE
+"Russia","20",10000,"Tmax","replication sensitivity","EGARCH",0.7966,TRUE
+"Russia","20",10000,"Tmax","replication sensitivity","EGARCH-IV",1,TRUE
+"Russia","20",10000,"Tmax","replication sensitivity","TGARCH",0.7346,TRUE
+"Russia","20",10000,"Tmax","replication sensitivity","FIGARCH",0.7966,TRUE
+"Russia","20",10000,"Tmax","replication sensitivity","MSM",0.7346,TRUE
+"Russia","20",10000,"Tmax","replication sensitivity","LSTM",0.2666,TRUE
+"Russia","20",10000,"Tmax","replication sensitivity","EWMA(0.94)",0.7346,TRUE
+"Russia","20",10000,"Tmax","replication sensitivity","Unconditional",0.2666,TRUE
+"India","default",5000,"Tmax","thesis call (block length not passed)","GARCH(1,1)",0.9916,TRUE
+"India","default",5000,"Tmax","thesis call (block length not passed)","EGARCH",0.4776,TRUE
+"India","default",5000,"Tmax","thesis call (block length not passed)","EGARCH-IV",0.9916,TRUE
+"India","default",5000,"Tmax","thesis call (block length not passed)","TGARCH",0.6562,TRUE
+"India","default",5000,"Tmax","thesis call (block length not passed)","FIGARCH",0.6562,TRUE
+"India","default",5000,"Tmax","thesis call (block length not passed)","MSM",1,TRUE
+"India","default",5000,"Tmax","thesis call (block length not passed)","LSTM",0.0084,FALSE
+"India","default",5000,"Tmax","thesis call (block length not passed)","EWMA(0.94)",0.6966,TRUE
+"India","default",5000,"Tmax","thesis call (block length not passed)","Unconditional",0,FALSE
+"India","20",5000,"Tmax","block 20, as stated in the paper","GARCH(1,1)",0.996,TRUE
+"India","20",5000,"Tmax","block 20, as stated in the paper","EGARCH",0.438,TRUE
+"India","20",5000,"Tmax","block 20, as stated in the paper","EGARCH-IV",0.996,TRUE
+"India","20",5000,"Tmax","block 20, as stated in the paper","TGARCH",0.6004,TRUE
+"India","20",5000,"Tmax","block 20, as stated in the paper","FIGARCH",0.6004,TRUE
+"India","20",5000,"Tmax","block 20, as stated in the paper","MSM",1,TRUE
+"India","20",5000,"Tmax","block 20, as stated in the paper","LSTM",0.0368,FALSE
+"India","20",5000,"Tmax","block 20, as stated in the paper","EWMA(0.94)",0.8284,TRUE
+"India","20",5000,"Tmax","block 20, as stated in the paper","Unconditional",2e-04,FALSE
+"India","5",2000,"Tmax","block sensitivity","GARCH(1,1)",0.993,TRUE
+"India","5",2000,"Tmax","block sensitivity","EGARCH",0.485,TRUE
+"India","5",2000,"Tmax","block sensitivity","EGARCH-IV",0.993,TRUE
+"India","5",2000,"Tmax","block sensitivity","TGARCH",0.6685,TRUE
+"India","5",2000,"Tmax","block sensitivity","FIGARCH",0.6685,TRUE
+"India","5",2000,"Tmax","block sensitivity","MSM",1,TRUE
+"India","5",2000,"Tmax","block sensitivity","LSTM",0.014,FALSE
+"India","5",2000,"Tmax","block sensitivity","EWMA(0.94)",0.7075,TRUE
+"India","5",2000,"Tmax","block sensitivity","Unconditional",0,FALSE
+"India","10",2000,"Tmax","block sensitivity","GARCH(1,1)",0.996,TRUE
+"India","10",2000,"Tmax","block sensitivity","EGARCH",0.4875,TRUE
+"India","10",2000,"Tmax","block sensitivity","EGARCH-IV",0.996,TRUE
+"India","10",2000,"Tmax","block sensitivity","TGARCH",0.692,TRUE
+"India","10",2000,"Tmax","block sensitivity","FIGARCH",0.692,TRUE
+"India","10",2000,"Tmax","block sensitivity","MSM",1,TRUE
+"India","10",2000,"Tmax","block sensitivity","LSTM",0.017,FALSE
+"India","10",2000,"Tmax","block sensitivity","EWMA(0.94)",0.79,TRUE
+"India","10",2000,"Tmax","block sensitivity","Unconditional",0,FALSE
+"India","40",2000,"Tmax","block sensitivity","GARCH(1,1)",0.9975,TRUE
+"India","40",2000,"Tmax","block sensitivity","EGARCH",0.3685,TRUE
+"India","40",2000,"Tmax","block sensitivity","EGARCH-IV",0.9975,TRUE
+"India","40",2000,"Tmax","block sensitivity","TGARCH",0.4595,TRUE
+"India","40",2000,"Tmax","block sensitivity","FIGARCH",0.5685,TRUE
+"India","40",2000,"Tmax","block sensitivity","MSM",1,TRUE
+"India","40",2000,"Tmax","block sensitivity","LSTM",0.058,FALSE
+"India","40",2000,"Tmax","block sensitivity","EWMA(0.94)",0.8675,TRUE
+"India","40",2000,"Tmax","block sensitivity","Unconditional",0.0025,FALSE
+"India","20",2000,"TR","range statistic","GARCH(1,1)",0.9965,TRUE
+"India","20",2000,"TR","range statistic","EGARCH",0.599,TRUE
+"India","20",2000,"TR","range statistic","EGARCH-IV",0.9965,TRUE
+"India","20",2000,"TR","range statistic","TGARCH",0.7325,TRUE
+"India","20",2000,"TR","range statistic","FIGARCH",0.5025,TRUE
+"India","20",2000,"TR","range statistic","MSM",1,TRUE
+"India","20",2000,"TR","range statistic","LSTM",5e-04,FALSE
+"India","20",2000,"TR","range statistic","EWMA(0.94)",0.7945,TRUE
+"India","20",2000,"TR","range statistic","Unconditional",0,FALSE
+"India","20",1000,"Tmax","replication sensitivity","GARCH(1,1)",0.997,TRUE
+"India","20",1000,"Tmax","replication sensitivity","EGARCH",0.437,TRUE
+"India","20",1000,"Tmax","replication sensitivity","EGARCH-IV",0.997,TRUE
+"India","20",1000,"Tmax","replication sensitivity","TGARCH",0.581,TRUE
+"India","20",1000,"Tmax","replication sensitivity","FIGARCH",0.581,TRUE
+"India","20",1000,"Tmax","replication sensitivity","MSM",1,TRUE
+"India","20",1000,"Tmax","replication sensitivity","LSTM",0.032,FALSE
+"India","20",1000,"Tmax","replication sensitivity","EWMA(0.94)",0.824,TRUE
+"India","20",1000,"Tmax","replication sensitivity","Unconditional",0,FALSE
+"India","20",10000,"Tmax","replication sensitivity","GARCH(1,1)",0.995,TRUE
+"India","20",10000,"Tmax","replication sensitivity","EGARCH",0.4422,TRUE
+"India","20",10000,"Tmax","replication sensitivity","EGARCH-IV",0.995,TRUE
+"India","20",10000,"Tmax","replication sensitivity","TGARCH",0.6057,TRUE
+"India","20",10000,"Tmax","replication sensitivity","FIGARCH",0.6057,TRUE
+"India","20",10000,"Tmax","replication sensitivity","MSM",1,TRUE
+"India","20",10000,"Tmax","replication sensitivity","LSTM",0.0396,FALSE
+"India","20",10000,"Tmax","replication sensitivity","EWMA(0.94)",0.8279,TRUE
+"India","20",10000,"Tmax","replication sensitivity","Unconditional",1e-04,FALSE
+"China","default",5000,"Tmax","thesis call (block length not passed)","GARCH(1,1)",0.4144,TRUE
+"China","default",5000,"Tmax","thesis call (block length not passed)","EGARCH",0.4144,TRUE
+"China","default",5000,"Tmax","thesis call (block length not passed)","EGARCH-IV",0.4106,TRUE
+"China","default",5000,"Tmax","thesis call (block length not passed)","TGARCH",0.4144,TRUE
+"China","default",5000,"Tmax","thesis call (block length not passed)","FIGARCH",0.4144,TRUE
+"China","default",5000,"Tmax","thesis call (block length not passed)","MSM",1,TRUE
+"China","default",5000,"Tmax","thesis call (block length not passed)","LSTM",0.9784,TRUE
+"China","default",5000,"Tmax","thesis call (block length not passed)","EWMA(0.94)",0.4144,TRUE
+"China","default",5000,"Tmax","thesis call (block length not passed)","Unconditional",0.325,TRUE
+"China","20",5000,"Tmax","block 20, as stated in the paper","GARCH(1,1)",0.4286,TRUE
+"China","20",5000,"Tmax","block 20, as stated in the paper","EGARCH",0.4286,TRUE
+"China","20",5000,"Tmax","block 20, as stated in the paper","EGARCH-IV",0.4286,TRUE
+"China","20",5000,"Tmax","block 20, as stated in the paper","TGARCH",0.4286,TRUE
+"China","20",5000,"Tmax","block 20, as stated in the paper","FIGARCH",0.4286,TRUE
+"China","20",5000,"Tmax","block 20, as stated in the paper","MSM",1,TRUE
+"China","20",5000,"Tmax","block 20, as stated in the paper","LSTM",0.9768,TRUE
+"China","20",5000,"Tmax","block 20, as stated in the paper","EWMA(0.94)",0.4286,TRUE
+"China","20",5000,"Tmax","block 20, as stated in the paper","Unconditional",0.4286,TRUE
+"China","5",2000,"Tmax","block sensitivity","GARCH(1,1)",0.395,TRUE
+"China","5",2000,"Tmax","block sensitivity","EGARCH",0.3885,TRUE
+"China","5",2000,"Tmax","block sensitivity","EGARCH-IV",0.3875,TRUE
+"China","5",2000,"Tmax","block sensitivity","TGARCH",0.395,TRUE
+"China","5",2000,"Tmax","block sensitivity","FIGARCH",0.395,TRUE
+"China","5",2000,"Tmax","block sensitivity","MSM",1,TRUE
+"China","5",2000,"Tmax","block sensitivity","LSTM",0.975,TRUE
+"China","5",2000,"Tmax","block sensitivity","EWMA(0.94)",0.395,TRUE
+"China","5",2000,"Tmax","block sensitivity","Unconditional",0.351,TRUE
+"China","10",2000,"Tmax","block sensitivity","GARCH(1,1)",0.408,TRUE
+"China","10",2000,"Tmax","block sensitivity","EGARCH",0.408,TRUE
+"China","10",2000,"Tmax","block sensitivity","EGARCH-IV",0.408,TRUE
+"China","10",2000,"Tmax","block sensitivity","TGARCH",0.408,TRUE
+"China","10",2000,"Tmax","block sensitivity","FIGARCH",0.408,TRUE
+"China","10",2000,"Tmax","block sensitivity","MSM",1,TRUE
+"China","10",2000,"Tmax","block sensitivity","LSTM",0.979,TRUE
+"China","10",2000,"Tmax","block sensitivity","EWMA(0.94)",0.408,TRUE
+"China","10",2000,"Tmax","block sensitivity","Unconditional",0.408,TRUE
+"China","40",2000,"Tmax","block sensitivity","GARCH(1,1)",0.4915,TRUE
+"China","40",2000,"Tmax","block sensitivity","EGARCH",0.4915,TRUE
+"China","40",2000,"Tmax","block sensitivity","EGARCH-IV",0.4915,TRUE
+"China","40",2000,"Tmax","block sensitivity","TGARCH",0.4915,TRUE
+"China","40",2000,"Tmax","block sensitivity","FIGARCH",0.4915,TRUE
+"China","40",2000,"Tmax","block sensitivity","MSM",1,TRUE
+"China","40",2000,"Tmax","block sensitivity","LSTM",0.983,TRUE
+"China","40",2000,"Tmax","block sensitivity","EWMA(0.94)",0.4915,TRUE
+"China","40",2000,"Tmax","block sensitivity","Unconditional",0.4915,TRUE
+"China","20",2000,"TR","range statistic","GARCH(1,1)",0.727,TRUE
+"China","20",2000,"TR","range statistic","EGARCH",0.727,TRUE
+"China","20",2000,"TR","range statistic","EGARCH-IV",0.727,TRUE
+"China","20",2000,"TR","range statistic","TGARCH",0.727,TRUE
+"China","20",2000,"TR","range statistic","FIGARCH",0.727,TRUE
+"China","20",2000,"TR","range statistic","MSM",1,TRUE
+"China","20",2000,"TR","range statistic","LSTM",0.9795,TRUE
+"China","20",2000,"TR","range statistic","EWMA(0.94)",0.727,TRUE
+"China","20",2000,"TR","range statistic","Unconditional",0.002,FALSE
+"China","20",1000,"Tmax","replication sensitivity","GARCH(1,1)",0.408,TRUE
+"China","20",1000,"Tmax","replication sensitivity","EGARCH",0.408,TRUE
+"China","20",1000,"Tmax","replication sensitivity","EGARCH-IV",0.408,TRUE
+"China","20",1000,"Tmax","replication sensitivity","TGARCH",0.408,TRUE
+"China","20",1000,"Tmax","replication sensitivity","FIGARCH",0.408,TRUE
+"China","20",1000,"Tmax","replication sensitivity","MSM",1,TRUE
+"China","20",1000,"Tmax","replication sensitivity","LSTM",0.983,TRUE
+"China","20",1000,"Tmax","replication sensitivity","EWMA(0.94)",0.408,TRUE
+"China","20",1000,"Tmax","replication sensitivity","Unconditional",0.408,TRUE
+"China","20",10000,"Tmax","replication sensitivity","GARCH(1,1)",0.4289,TRUE
+"China","20",10000,"Tmax","replication sensitivity","EGARCH",0.4289,TRUE
+"China","20",10000,"Tmax","replication sensitivity","EGARCH-IV",0.4289,TRUE
+"China","20",10000,"Tmax","replication sensitivity","TGARCH",0.4289,TRUE
+"China","20",10000,"Tmax","replication sensitivity","FIGARCH",0.4289,TRUE
+"China","20",10000,"Tmax","replication sensitivity","MSM",1,TRUE
+"China","20",10000,"Tmax","replication sensitivity","LSTM",0.9793,TRUE
+"China","20",10000,"Tmax","replication sensitivity","EWMA(0.94)",0.4289,TRUE
+"China","20",10000,"Tmax","replication sensitivity","Unconditional",0.4289,TRUE
+"South Africa","default",5000,"Tmax","thesis call (block length not passed)","GARCH(1,1)",0.035,FALSE
+"South Africa","default",5000,"Tmax","thesis call (block length not passed)","EGARCH",0.1218,TRUE
+"South Africa","default",5000,"Tmax","thesis call (block length not passed)","EGARCH-IV",1,TRUE
+"South Africa","default",5000,"Tmax","thesis call (block length not passed)","TGARCH",0.1218,TRUE
+"South Africa","default",5000,"Tmax","thesis call (block length not passed)","FIGARCH",0.0238,FALSE
+"South Africa","default",5000,"Tmax","thesis call (block length not passed)","MSM",0.1218,TRUE
+"South Africa","default",5000,"Tmax","thesis call (block length not passed)","LSTM",0.0028,FALSE
+"South Africa","default",5000,"Tmax","thesis call (block length not passed)","EWMA(0.94)",0.0238,FALSE
+"South Africa","default",5000,"Tmax","thesis call (block length not passed)","Unconditional",0.0012,FALSE
+"South Africa","20",5000,"Tmax","block 20, as stated in the paper","GARCH(1,1)",0.0636,FALSE
+"South Africa","20",5000,"Tmax","block 20, as stated in the paper","EGARCH",0.0636,FALSE
+"South Africa","20",5000,"Tmax","block 20, as stated in the paper","EGARCH-IV",1,TRUE
+"South Africa","20",5000,"Tmax","block 20, as stated in the paper","TGARCH",0.0958,FALSE
+"South Africa","20",5000,"Tmax","block 20, as stated in the paper","FIGARCH",0.0508,FALSE
+"South Africa","20",5000,"Tmax","block 20, as stated in the paper","MSM",0.0636,FALSE
+"South Africa","20",5000,"Tmax","block 20, as stated in the paper","LSTM",0.012,FALSE
+"South Africa","20",5000,"Tmax","block 20, as stated in the paper","EWMA(0.94)",0.0526,FALSE
+"South Africa","20",5000,"Tmax","block 20, as stated in the paper","Unconditional",0.0064,FALSE
+"South Africa","5",2000,"Tmax","block sensitivity","GARCH(1,1)",0.037,FALSE
+"South Africa","5",2000,"Tmax","block sensitivity","EGARCH",0.118,TRUE
+"South Africa","5",2000,"Tmax","block sensitivity","EGARCH-IV",1,TRUE
+"South Africa","5",2000,"Tmax","block sensitivity","TGARCH",0.118,TRUE
+"South Africa","5",2000,"Tmax","block sensitivity","FIGARCH",0.026,FALSE
+"South Africa","5",2000,"Tmax","block sensitivity","MSM",0.118,TRUE
+"South Africa","5",2000,"Tmax","block sensitivity","LSTM",0.0035,FALSE
+"South Africa","5",2000,"Tmax","block sensitivity","EWMA(0.94)",0.026,FALSE
+"South Africa","5",2000,"Tmax","block sensitivity","Unconditional",0.002,FALSE
+"South Africa","10",2000,"Tmax","block sensitivity","GARCH(1,1)",0.0435,FALSE
+"South Africa","10",2000,"Tmax","block sensitivity","EGARCH",0.0855,FALSE
+"South Africa","10",2000,"Tmax","block sensitivity","EGARCH-IV",1,TRUE
+"South Africa","10",2000,"Tmax","block sensitivity","TGARCH",0.0855,FALSE
+"South Africa","10",2000,"Tmax","block sensitivity","FIGARCH",0.04,FALSE
+"South Africa","10",2000,"Tmax","block sensitivity","MSM",0.0855,FALSE
+"South Africa","10",2000,"Tmax","block sensitivity","LSTM",0.0075,FALSE
+"South Africa","10",2000,"Tmax","block sensitivity","EWMA(0.94)",0.04,FALSE
+"South Africa","10",2000,"Tmax","block sensitivity","Unconditional",0.0075,FALSE
+"South Africa","40",2000,"Tmax","block sensitivity","GARCH(1,1)",0.0815,FALSE
+"South Africa","40",2000,"Tmax","block sensitivity","EGARCH",0.09,FALSE
+"South Africa","40",2000,"Tmax","block sensitivity","EGARCH-IV",1,TRUE
+"South Africa","40",2000,"Tmax","block sensitivity","TGARCH",0.1125,TRUE
+"South Africa","40",2000,"Tmax","block sensitivity","FIGARCH",0.0335,FALSE
+"South Africa","40",2000,"Tmax","block sensitivity","MSM",0.09,FALSE
+"South Africa","40",2000,"Tmax","block sensitivity","LSTM",0.016,FALSE
+"South Africa","40",2000,"Tmax","block sensitivity","EWMA(0.94)",0.09,FALSE
+"South Africa","40",2000,"Tmax","block sensitivity","Unconditional",0.006,FALSE
+"South Africa","20",2000,"TR","range statistic","GARCH(1,1)",0.078,FALSE
+"South Africa","20",2000,"TR","range statistic","EGARCH",0.118,TRUE
+"South Africa","20",2000,"TR","range statistic","EGARCH-IV",1,TRUE
+"South Africa","20",2000,"TR","range statistic","TGARCH",0.118,TRUE
+"South Africa","20",2000,"TR","range statistic","FIGARCH",0.078,FALSE
+"South Africa","20",2000,"TR","range statistic","MSM",0.078,FALSE
+"South Africa","20",2000,"TR","range statistic","LSTM",0.007,FALSE
+"South Africa","20",2000,"TR","range statistic","EWMA(0.94)",0.078,FALSE
+"South Africa","20",2000,"TR","range statistic","Unconditional",0.007,FALSE
+"South Africa","20",1000,"Tmax","replication sensitivity","GARCH(1,1)",0.06,FALSE
+"South Africa","20",1000,"Tmax","replication sensitivity","EGARCH",0.06,FALSE
+"South Africa","20",1000,"Tmax","replication sensitivity","EGARCH-IV",1,TRUE
+"South Africa","20",1000,"Tmax","replication sensitivity","TGARCH",0.085,FALSE
+"South Africa","20",1000,"Tmax","replication sensitivity","FIGARCH",0.046,FALSE
+"South Africa","20",1000,"Tmax","replication sensitivity","MSM",0.06,FALSE
+"South Africa","20",1000,"Tmax","replication sensitivity","LSTM",0.016,FALSE
+"South Africa","20",1000,"Tmax","replication sensitivity","EWMA(0.94)",0.059,FALSE
+"South Africa","20",1000,"Tmax","replication sensitivity","Unconditional",0.007,FALSE
+"South Africa","20",10000,"Tmax","replication sensitivity","GARCH(1,1)",0.0617,FALSE
+"South Africa","20",10000,"Tmax","replication sensitivity","EGARCH",0.0617,FALSE
+"South Africa","20",10000,"Tmax","replication sensitivity","EGARCH-IV",1,TRUE
+"South Africa","20",10000,"Tmax","replication sensitivity","TGARCH",0.0949,FALSE
+"South Africa","20",10000,"Tmax","replication sensitivity","FIGARCH",0.0512,FALSE
+"South Africa","20",10000,"Tmax","replication sensitivity","MSM",0.0617,FALSE
+"South Africa","20",10000,"Tmax","replication sensitivity","LSTM",0.011,FALSE
+"South Africa","20",10000,"Tmax","replication sensitivity","EWMA(0.94)",0.0541,FALSE
+"South Africa","20",10000,"Tmax","replication sensitivity","Unconditional",0.0066,FALSE

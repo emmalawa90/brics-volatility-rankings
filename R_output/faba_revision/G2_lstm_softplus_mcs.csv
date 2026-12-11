@@ -1,0 +1,101 @@
+"Market","Objective","MedianSeed","Model","QLIKE","MCS_p"
+"Brazil","mse",42,"GARCH(1,1)",0.991145669650344,0.002
+"Brazil","mse",42,"EGARCH",0.96616365497292,0.1044
+"Brazil","mse",42,"EGARCH-IV",0.981459142294507,0.0702
+"Brazil","mse",42,"TGARCH",0.979882692507744,0.0694
+"Brazil","mse",42,"FIGARCH",0.949395508450701,0.1044
+"Brazil","mse",42,"MSM",0.994356564173425,2e-04
+"Brazil","mse",42,"LSTM",0.98596002430607,0.0702
+"Brazil","mse",42,"EWMA(0.94)",0.918307605792403,1
+"Brazil","mse",42,"Unconditional",1.30851012103881,0
+"Brazil","mse",42,"LSTM-softplus-mse",1.11755829523641,0
+"Brazil","qlike",42,"GARCH(1,1)",0.991145669650344,0.002
+"Brazil","qlike",42,"EGARCH",0.96616365497292,0.1044
+"Brazil","qlike",42,"EGARCH-IV",0.981459142294507,0.0702
+"Brazil","qlike",42,"TGARCH",0.979882692507744,0.0694
+"Brazil","qlike",42,"FIGARCH",0.949395508450701,0.1044
+"Brazil","qlike",42,"MSM",0.994356564173425,2e-04
+"Brazil","qlike",42,"LSTM",0.98596002430607,0.0702
+"Brazil","qlike",42,"EWMA(0.94)",0.918307605792403,1
+"Brazil","qlike",42,"Unconditional",1.30851012103881,0
+"Brazil","qlike",42,"LSTM-softplus-qlike",1.06647343217164,0
+"Russia","mse",42,"GARCH(1,1)",2.20815887855368,0.7294
+"Russia","mse",42,"EGARCH",2.2062528093921,0.788
+"Russia","mse",42,"EGARCH-IV",2.15358552745893,1
+"Russia","mse",42,"TGARCH",2.21494978221068,0.7294
+"Russia","mse",42,"FIGARCH",2.1794401655334,0.788
+"Russia","mse",42,"MSM",2.34337132306553,0.7294
+"Russia","mse",42,"LSTM",2.37168610532447,0.3176
+"Russia","mse",42,"EWMA(0.94)",2.23137012818424,0.7294
+"Russia","mse",42,"Unconditional",3.9663711705101,0.3176
+"Russia","mse",42,"LSTM-softplus-mse",2.36768368568336,0.3176
+"Russia","qlike",42,"GARCH(1,1)",2.20815887855368,0.7294
+"Russia","qlike",42,"EGARCH",2.2062528093921,0.788
+"Russia","qlike",42,"EGARCH-IV",2.15358552745893,1
+"Russia","qlike",42,"TGARCH",2.21494978221068,0.7294
+"Russia","qlike",42,"FIGARCH",2.1794401655334,0.788
+"Russia","qlike",42,"MSM",2.34337132306553,0.7294
+"Russia","qlike",42,"LSTM",2.37168610532447,0.3012
+"Russia","qlike",42,"EWMA(0.94)",2.23137012818424,0.7294
+"Russia","qlike",42,"Unconditional",3.9663711705101,0.3012
+"Russia","qlike",42,"LSTM-softplus-qlike",2.32539960044059,0.6938
+"India","mse",7,"GARCH(1,1)",0.420672631805751,0.996
+"India","mse",7,"EGARCH",0.476611757015655,0.438
+"India","mse",7,"EGARCH-IV",0.423195945991407,0.996
+"India","mse",7,"TGARCH",0.468162907002377,0.6004
+"India","mse",7,"FIGARCH",0.445051155240123,0.6004
+"India","mse",7,"MSM",0.419809476112146,1
+"India","mse",7,"LSTM",0.588041516921488,0.0368
+"India","mse",7,"EWMA(0.94)",0.438209354960406,0.8284
+"India","mse",7,"Unconditional",0.684204093235033,2e-04
+"India","mse",7,"LSTM-softplus-mse",0.544508914979158,0.0348
+"India","qlike",42,"GARCH(1,1)",0.420672631805751,0.996
+"India","qlike",42,"EGARCH",0.476611757015655,0.438
+"India","qlike",42,"EGARCH-IV",0.423195945991407,0.996
+"India","qlike",42,"TGARCH",0.468162907002377,0.6004
+"India","qlike",42,"FIGARCH",0.445051155240123,0.6004
+"India","qlike",42,"MSM",0.419809476112146,1
+"India","qlike",42,"LSTM",0.588041516921488,0.0374
+"India","qlike",42,"EWMA(0.94)",0.438209354960406,0.8284
+"India","qlike",42,"Unconditional",0.684204093235033,2e-04
+"India","qlike",42,"LSTM-softplus-qlike",0.497840981505756,0.0884
+"China","mse",42,"GARCH(1,1)",1.47824125392312,0.49
+"China","mse",42,"EGARCH",1.49092494528724,0.49
+"China","mse",42,"EGARCH-IV",1.49296633698529,0.49
+"China","mse",42,"TGARCH",1.48918097756085,0.49
+"China","mse",42,"FIGARCH",1.50940291379738,0.49
+"China","mse",42,"MSM",1.42640840931015,1
+"China","mse",42,"LSTM",1.42677993073625,0.9768
+"China","mse",42,"EWMA(0.94)",1.49166319735511,0.49
+"China","mse",42,"Unconditional",1.54425022003255,0.49
+"China","mse",42,"LSTM-softplus-mse",1.46009090702759,0.5878
+"China","qlike",99,"GARCH(1,1)",1.47824125392312,0.46
+"China","qlike",99,"EGARCH",1.49092494528724,0.46
+"China","qlike",99,"EGARCH-IV",1.49296633698529,0.46
+"China","qlike",99,"TGARCH",1.48918097756085,0.46
+"China","qlike",99,"FIGARCH",1.50940291379738,0.46
+"China","qlike",99,"MSM",1.42640840931015,1
+"China","qlike",99,"LSTM",1.42677993073625,0.9768
+"China","qlike",99,"EWMA(0.94)",1.49166319735511,0.46
+"China","qlike",99,"Unconditional",1.54425022003255,0.46
+"China","qlike",99,"LSTM-softplus-qlike",1.56101181343329,0.46
+"South Africa","mse",23,"GARCH(1,1)",0.806835583377142,0.1324
+"South Africa","mse",23,"EGARCH",0.765984915100032,0.1324
+"South Africa","mse",23,"EGARCH-IV",0.752417128438249,1
+"South Africa","mse",23,"TGARCH",0.762769369096683,0.1324
+"South Africa","mse",23,"FIGARCH",0.816604541771828,0.1324
+"South Africa","mse",23,"MSM",0.795493139837613,0.1324
+"South Africa","mse",23,"LSTM",0.883812713492076,0.0118
+"South Africa","mse",23,"EWMA(0.94)",0.831436452256837,0.1324
+"South Africa","mse",23,"Unconditional",0.91094697825679,0.005
+"South Africa","mse",23,"LSTM-softplus-mse",0.827960920663892,0.1324
+"South Africa","qlike",99,"GARCH(1,1)",0.806835583377142,0.069
+"South Africa","qlike",99,"EGARCH",0.765984915100032,0.069
+"South Africa","qlike",99,"EGARCH-IV",0.752417128438249,1
+"South Africa","qlike",99,"TGARCH",0.762769369096683,0.0958
+"South Africa","qlike",99,"FIGARCH",0.816604541771828,0.0668
+"South Africa","qlike",99,"MSM",0.795493139837613,0.069
+"South Africa","qlike",99,"LSTM",0.883812713492076,0.0186
+"South Africa","qlike",99,"EWMA(0.94)",0.831436452256837,0.069
+"South Africa","qlike",99,"Unconditional",0.91094697825679,0.0104
+"South Africa","qlike",99,"LSTM-softplus-qlike",0.829014371196884,0.069

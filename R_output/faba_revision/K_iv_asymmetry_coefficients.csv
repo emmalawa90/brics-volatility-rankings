@@ -1,0 +1,26 @@
+"Market","Parameter","Estimate"
+"Brazil","ar1",0.977371060573859
+"Brazil","ma1",-0.00242483482601341
+"Brazil","intercept",36.0133392221942
+"Brazil","pos",0.0533255556388212
+"Brazil","neg",0.192981194239582
+"Russia","ar1",0.97863842819664
+"Russia","ma1",-0.132388652795464
+"Russia","intercept",29.5504605951463
+"Russia","pos",-0.114609521157099
+"Russia","neg",-0.0546946591522914
+"India","ar1",0.981290488051047
+"India","ma1",0.0260434541169208
+"India","intercept",18.4037513359825
+"India","pos",0.0224549969415824
+"India","neg",-0.0741656074603538
+"China","ar1",0.973261021941386
+"China","ma1",-0.059581738230292
+"China","intercept",25.3470259483587
+"China","pos",0.0482138693794187
+"China","neg",-0.0339560428746708
+"South Africa","ar1",0.98598736481795
+"South Africa","ma1",-0.0610644508704984
+"South Africa","intercept",19.760556162512
+"South Africa","pos",0.00802863447036906
+"South Africa","neg",-0.031921772444897

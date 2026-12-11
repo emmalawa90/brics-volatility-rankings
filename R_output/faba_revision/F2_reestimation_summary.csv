@@ -1,0 +1,11 @@
+"Market","Scheme","Spearman_vs_fixed","Best","Best_fixed","MCS_size","Models"
+"Brazil","expanding",0.983333333333333,"EWMA(0.94)","EWMA(0.94)",5,9
+"China","expanding",0.966666666666667,"MSM","MSM",9,9
+"India","expanding",0.95,"EGARCH-IV","MSM",7,9
+"Russia","expanding",1,"EGARCH-IV","EGARCH-IV",9,9
+"South Africa","expanding",1,"EGARCH-IV","EGARCH-IV",2,9
+"Brazil","rolling",0.976190476190476,"EWMA(0.94)","EWMA(0.94)",5,8
+"China","rolling",0.952380952380953,"LSTM","LSTM",8,8
+"India","rolling",0.952380952380953,"EGARCH-IV","GARCH(1,1)",6,8
+"Russia","rolling",0.976190476190476,"EGARCH-IV","EGARCH-IV",8,8
+"South Africa","rolling",1,"EGARCH-IV","EGARCH-IV",3,8

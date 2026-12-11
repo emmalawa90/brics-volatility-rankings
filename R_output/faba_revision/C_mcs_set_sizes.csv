@@ -1,0 +1,41 @@
+"Market","Block","B","Statistic","InMCS"
+"Brazil","20",1000,"Tmax",3
+"China","20",1000,"Tmax",9
+"India","20",1000,"Tmax",7
+"Russia","20",1000,"Tmax",9
+"South Africa","20",1000,"Tmax",1
+"Brazil","10",2000,"Tmax",1
+"China","10",2000,"Tmax",9
+"India","10",2000,"Tmax",7
+"Russia","10",2000,"Tmax",9
+"South Africa","10",2000,"Tmax",1
+"Brazil","40",2000,"Tmax",6
+"China","40",2000,"Tmax",9
+"India","40",2000,"Tmax",7
+"Russia","40",2000,"Tmax",9
+"South Africa","40",2000,"Tmax",2
+"Brazil","5",2000,"Tmax",1
+"China","5",2000,"Tmax",9
+"India","5",2000,"Tmax",7
+"Russia","5",2000,"Tmax",9
+"South Africa","5",2000,"Tmax",4
+"Brazil","20",5000,"Tmax",3
+"China","20",5000,"Tmax",9
+"India","20",5000,"Tmax",7
+"Russia","20",5000,"Tmax",9
+"South Africa","20",5000,"Tmax",1
+"Brazil","default",5000,"Tmax",1
+"China","default",5000,"Tmax",9
+"India","default",5000,"Tmax",7
+"Russia","default",5000,"Tmax",9
+"South Africa","default",5000,"Tmax",4
+"Brazil","20",10000,"Tmax",3
+"China","20",10000,"Tmax",9
+"India","20",10000,"Tmax",7
+"Russia","20",10000,"Tmax",9
+"South Africa","20",10000,"Tmax",1
+"Brazil","20",2000,"TR",1
+"China","20",2000,"TR",8
+"India","20",2000,"TR",7
+"Russia","20",2000,"TR",9
+"South Africa","20",2000,"TR",3

@@ -1,0 +1,6 @@
+"Market","IndexDays","ZeroOrMissingPrice","IV_missing_on_index_days","IV_filled_forward_in_test","Longest_IV_gap_days","IV_on_non_index_days","First","Last"
+"Brazil",3533,0,93,21,2,140,2011-06-29,2025-09-23
+"Russia",3161,0,1,0,1,7,2011-11-10,2024-06-19
+"India",3533,0,5,1,1,0,2011-06-23,2025-09-23
+"China",2596,0,87,17,3,178,2011-06-10,2022-02-10
+"South Africa",3601,0,69,0,3,0,2011-04-26,2025-09-22

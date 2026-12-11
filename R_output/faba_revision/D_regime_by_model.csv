@@ -1,0 +1,136 @@
+"Market","Regime","Model","QLIKE_calm","QLIKE_turbulent","Rank_calm","Rank_turbulent","MeanLogForecast","BootFreqBestCalm","BootFreqBestTurbulent"
+"Brazil","ex ante: EWMA above expanding median (thesis RegimeEW state)","GARCH(1,1)",0.944911800892485,1.1797399400511,5,6,0.326189639271921,0,0
+"Brazil","ex ante: EWMA above expanding median (thesis RegimeEW state)","EGARCH",0.93045371961443,1.11182936251439,3,4,0.281008280655196,0.001,0.027
+"Brazil","ex ante: EWMA above expanding median (thesis RegimeEW state)","EGARCH-IV",0.951918362976447,1.10196001908113,7,1,0.320302521939866,0,0.4765
+"Brazil","ex ante: EWMA above expanding median (thesis RegimeEW state)","TGARCH",0.947722115548058,1.11107008197639,6,3,0.3121630352394,0,0.005
+"Brazil","ex ante: EWMA above expanding median (thesis RegimeEW state)","FIGARCH",0.890511803111931,1.18959019137936,2,7,0.187654116579941,0.0795,0
+"Brazil","ex ante: EWMA above expanding median (thesis RegimeEW state)","MSM",0.942568068584819,1.20560891668234,4,8,0.335263197869636,0,0
+"Brazil","ex ante: EWMA above expanding median (thesis RegimeEW state)","LSTM",0.9574561037433,1.10223141250097,8,2,0.25434827343291,0,0.482
+"Brazil","ex ante: EWMA above expanding median (thesis RegimeEW state)","EWMA(0.94)",0.865003830094779,1.13574099299063,1,5,-0.108974790200718,0.9195,0.0095
+"Brazil","ex ante: EWMA above expanding median (thesis RegimeEW state)","Unconditional",1.29827093695815,1.35027715250453,9,9,0.937479543239218,0,0
+"Brazil","ex ante: 20-day realised variance above its trailing 500-day 90th pct","GARCH(1,1)",0.970992686760659,1.2871705960966,7,6,0.326189639271921,0,0.00351229302558956
+"Brazil","ex ante: 20-day realised variance above its trailing 500-day 90th pct","EGARCH",0.945332208533319,1.27215445711906,3,5,0.281008280655196,0.0095333667837431,0
+"Brazil","ex ante: 20-day realised variance above its trailing 500-day 90th pct","EGARCH-IV",0.962337566465203,1.26233384503161,5,3,0.320302521939866,0.000501756146512795,0.268439538384345
+"Brazil","ex ante: 20-day realised variance above its trailing 500-day 90th pct","TGARCH",0.960522644782434,1.2642602824284,4,4,0.3121630352394,0,0.0812844957350728
+"Brazil","ex ante: 20-day realised variance above its trailing 500-day 90th pct","FIGARCH",0.924902072046605,1.30917687429754,2,8,0.187654116579941,0.0190667335674862,0
+"Brazil","ex ante: 20-day realised variance above its trailing 500-day 90th pct","MSM",0.973803448118813,1.29625900222006,8,7,0.335263197869636,0,0.00200702458605118
+"Brazil","ex ante: 20-day realised variance above its trailing 500-day 90th pct","LSTM",0.969725410685956,1.22442845992597,6,1,0.25434827343291,0,0.597089814350226
+"Brazil","ex ante: 20-day realised variance above its trailing 500-day 90th pct","EWMA(0.94)",0.894896136111927,1.26219608265452,1,2,-0.108974790200718,0.970898143502258,0.0291018564977421
+"Brazil","ex ante: 20-day realised variance above its trailing 500-day 90th pct","Unconditional",1.29990614040747,1.43489303653477,9,9,0.937479543239218,0,0.0185649774209734
+"Brazil","outcome-conditioned: top decile of squared return (descriptive)","GARCH(1,1)",0.712783703145047,3.48072100388785,7,5,0.326189639271921,0,0
+"Brazil","outcome-conditioned: top decile of squared return (descriptive)","EGARCH",0.684824343938677,3.48236735225101,4,6,0.281008280655196,0,0
+"Brazil","outcome-conditioned: top decile of squared return (descriptive)","EGARCH-IV",0.707388048228866,3.43265836386749,6,2,0.320302521939866,0,0
+"Brazil","outcome-conditioned: top decile of squared return (descriptive)","TGARCH",0.70274716565445,3.45848916506889,5,4,0.3121630352394,0,0
+"Brazil","outcome-conditioned: top decile of squared return (descriptive)","FIGARCH",0.642419680399984,3.69488354805923,2,7,0.187654116579941,0,0
+"Brazil","outcome-conditioned: top decile of squared return (descriptive)","MSM",0.721412346399037,3.43547738511337,8,3,0.335263197869636,0,0
+"Brazil","outcome-conditioned: top decile of squared return (descriptive)","LSTM",0.672426723586519,3.79009588285417,3,8,0.25434827343291,0,0
+"Brazil","outcome-conditioned: top decile of squared return (descriptive)","EWMA(0.94)",0.526639569748864,4.42125412533673,1,9,-0.108974790200718,1,0
+"Brazil","outcome-conditioned: top decile of squared return (descriptive)","Unconditional",1.14900487441288,2.73507112959471,9,1,0.937479543239218,0,1
+"Russia","ex ante: EWMA above expanding median (thesis RegimeEW state)","GARCH(1,1)",1.63186534632969,4.66701128270934,5,3,1.10640945906093,0.013,0.001
+"Russia","ex ante: EWMA above expanding median (thesis RegimeEW state)","EGARCH",1.62625095693036,4.68092737989554,3,4,1.03587369820453,0.2935,0.037
+"Russia","ex ante: EWMA above expanding median (thesis RegimeEW state)","EGARCH-IV",1.66098470436609,4.25534903932171,7,1,1.32727195559949,0.173,0.8355
+"Russia","ex ante: EWMA above expanding median (thesis RegimeEW state)","TGARCH",1.63500543797455,4.68937898428482,6,5,1.04572136786631,0.0145,0.0025
+"Russia","ex ante: EWMA above expanding median (thesis RegimeEW state)","FIGARCH",1.62488654280971,4.54553562248783,2,2,1.16458774997915,0.024,5e-04
+"Russia","ex ante: EWMA above expanding median (thesis RegimeEW state)","MSM",1.63118539771213,5.38203127124004,4,8,0.999318888046336,0.0285,0.118
+"Russia","ex ante: EWMA above expanding median (thesis RegimeEW state)","LSTM",1.73829259704985,5.07416507396287,8,7,0.654217756211,0.013,0.004
+"Russia","ex ante: EWMA above expanding median (thesis RegimeEW state)","EWMA(0.94)",1.61990993256831,4.84026696281221,1,6,1.03201442994934,0.4405,0
+"Russia","ex ante: EWMA above expanding median (thesis RegimeEW state)","Unconditional",1.88631884638183,12.8412610867907,9,9,1.12996833174718,0,0.0015
+"Russia","ex ante: 20-day realised variance above its trailing 500-day 90th pct","GARCH(1,1)",1.7744345058447,5.63519230235276,4,3,1.10640945906093,0.0135,5e-04
+"Russia","ex ante: 20-day realised variance above its trailing 500-day 90th pct","EGARCH",1.76425461344319,5.69866109005889,1,5,1.03587369820453,0.4385,0.0185
+"Russia","ex ante: 20-day realised variance above its trailing 500-day 90th pct","EGARCH-IV",1.78932178810628,5.03178211586509,7,1,1.32727195559949,0.237,0.7455
+"Russia","ex ante: 20-day realised variance above its trailing 500-day 90th pct","TGARCH",1.77509827674988,5.69039618451365,5,4,1.04572136786631,0.0115,0.031
+"Russia","ex ante: 20-day realised variance above its trailing 500-day 90th pct","FIGARCH",1.76960862885944,5.41768653277419,2,2,1.16458774997915,0.04,5e-04
+"Russia","ex ante: 20-day realised variance above its trailing 500-day 90th pct","MSM",1.76978493565228,6.8755116517815,3,8,0.999318888046336,0.087,0.195
+"Russia","ex ante: 20-day realised variance above its trailing 500-day 90th pct","LSTM",1.89081795316951,6.17122178643618,8,7,0.654217756211,0.013,0.0055
+"Russia","ex ante: 20-day realised variance above its trailing 500-day 90th pct","EWMA(0.94)",1.783211269323,5.77245632284835,6,6,1.03201442994934,0.1595,0
+"Russia","ex ante: 20-day realised variance above its trailing 500-day 90th pct","Unconditional",2.07731917456431,18.8925425750958,9,9,1.12996833174718,0,0.0035
+"Russia","outcome-conditioned: top decile of squared return (descriptive)","GARCH(1,1)",1.5387949072702,8.14876412369449,5,4,1.10640945906093,0,0
+"Russia","outcome-conditioned: top decile of squared return (descriptive)","EGARCH",1.49127200994308,8.55170740450222,3,5,1.03587369820453,0,0
+"Russia","outcome-conditioned: top decile of squared return (descriptive)","EGARCH-IV",1.63867861639055,6.72338436319079,9,1,1.32727195559949,0,0.9995
+"Russia","outcome-conditioned: top decile of squared return (descriptive)","TGARCH",1.49619112469808,8.59393286763502,4,6,1.04572136786631,0,5e-04
+"Russia","outcome-conditioned: top decile of squared return (descriptive)","FIGARCH",1.57813318270384,7.51603963814577,6,2,1.16458774997915,0,0
+"Russia","outcome-conditioned: top decile of squared return (descriptive)","MSM",1.48566418397509,9.95552218249325,2,7,0.999318888046336,0,0
+"Russia","outcome-conditioned: top decile of squared return (descriptive)","LSTM",1.3862141076738,11.1177500844742,1,8,0.654217756211,1,0
+"Russia","outcome-conditioned: top decile of squared return (descriptive)","EWMA(0.94)",1.58261707611786,7.98905346527335,7,3,1.03201442994934,0,0
+"Russia","outcome-conditioned: top decile of squared return (descriptive)","Unconditional",1.61631455929749,24.823123595022,8,9,1.12996833174718,0,0
+"India","ex ante: EWMA above expanding median (thesis RegimeEW state)","GARCH(1,1)",0.155117616485515,0.598337098320235,3,2,-0.459622587363066,0.233,0.077
+"India","ex ante: EWMA above expanding median (thesis RegimeEW state)","EGARCH",0.174069616520993,0.67902174699199,4,7,-0.445640256312353,0.023,0
+"India","ex ante: EWMA above expanding median (thesis RegimeEW state)","EGARCH-IV",0.148735659415464,0.606818312660419,1,3,-0.685973424284381,0.4755,0.291
+"India","ex ante: EWMA above expanding median (thesis RegimeEW state)","TGARCH",0.180361834145222,0.660710669694043,7,6,-0.4502806552761,0.0075,0.039
+"India","ex ante: EWMA above expanding median (thesis RegimeEW state)","FIGARCH",0.151512413030377,0.641437595063665,2,5,-0.481808622925008,0.1225,0
+"India","ex ante: EWMA above expanding median (thesis RegimeEW state)","MSM",0.174552502549387,0.583893928873992,5,1,-0.397354906418108,0.047,0.451
+"India","ex ante: EWMA above expanding median (thesis RegimeEW state)","LSTM",0.438971993484254,0.687773609433869,8,8,0.0596062876974673,0,0
+"India","ex ante: EWMA above expanding median (thesis RegimeEW state)","EWMA(0.94)",0.176178241240387,0.613516223004768,6,4,-0.646180614285871,0.0915,0.142
+"India","ex ante: EWMA above expanding median (thesis RegimeEW state)","Unconditional",0.553929697678217,0.771361667567371,9,9,0.187426980253027,0,0
+"India","ex ante: 20-day realised variance above its trailing 500-day 90th pct","GARCH(1,1)",0.350002202500708,0.997967437427465,1,7,-0.459622587363066,0.579,0.001
+"India","ex ante: 20-day realised variance above its trailing 500-day 90th pct","EGARCH",0.435536977933002,0.812144692638887,7,3,-0.445640256312353,0,0
+"India","ex ante: 20-day realised variance above its trailing 500-day 90th pct","EGARCH-IV",0.397428403464574,0.633686650528782,5,1,-0.685973424284381,0.069,0.9935
+"India","ex ante: 20-day realised variance above its trailing 500-day 90th pct","TGARCH",0.43217465239253,0.762144882971128,6,2,-0.4502806552761,0.0015,0.0055
+"India","ex ante: 20-day realised variance above its trailing 500-day 90th pct","FIGARCH",0.365144623584296,1.09779412162344,3,9,-0.481808622925008,0.025,0
+"India","ex ante: 20-day realised variance above its trailing 500-day 90th pct","MSM",0.364470627130842,0.871863190517862,2,4,-0.397354906418108,0.1425,0
+"India","ex ante: 20-day realised variance above its trailing 500-day 90th pct","LSTM",0.551973198686269,0.882677519128664,8,5,0.0596062876974673,0,0
+"India","ex ante: 20-day realised variance above its trailing 500-day 90th pct","EWMA(0.94)",0.367717892309088,1.01404221220299,4,8,-0.646180614285871,0.183,0
+"India","ex ante: 20-day realised variance above its trailing 500-day 90th pct","Unconditional",0.650351320633579,0.960741677213144,9,6,0.187426980253027,0,0
+"India","outcome-conditioned: top decile of squared return (descriptive)","GARCH(1,1)",-0.00392515098398673,4.21813167506608,4,4,-0.459622587363066,0,0
+"India","outcome-conditioned: top decile of squared return (descriptive)","EGARCH",0.000109566889804356,4.73828627433841,6,7,-0.445640256312353,0,0
+"India","outcome-conditioned: top decile of squared return (descriptive)","EGARCH-IV",-0.103849443711107,5.13691175530262,1,9,-0.685973424284381,0.8605,0
+"India","outcome-conditioned: top decile of squared return (descriptive)","TGARCH",-0.00788786345386335,4.72580007939269,3,6,-0.4502806552761,0,0
+"India","outcome-conditioned: top decile of squared return (descriptive)","FIGARCH",-0.00132005101667999,4.43724433795942,5,5,-0.481808622925008,0,0
+"India","outcome-conditioned: top decile of squared return (descriptive)","MSM",0.0243820377331972,3.95637881936049,7,3,-0.397354906418108,0,0
+"India","outcome-conditioned: top decile of squared return (descriptive)","LSTM",0.315619834075625,3.02448896209223,8,1,0.0596062876974673,0,0.5845
+"India","outcome-conditioned: top decile of squared return (descriptive)","EWMA(0.94)",-0.0620498585284947,4.91235865869916,2,8,-0.646180614285871,0.1395,0
+"India","outcome-conditioned: top decile of squared return (descriptive)","Unconditional",0.417232908241042,3.07190412804045,9,2,0.187426980253027,0,0.4155
+"China","ex ante: EWMA above expanding median (thesis RegimeEW state)","GARCH(1,1)",1.13330592616308,2.15047317109184,5,4,0.406810053943971,0.018,0.0285
+"China","ex ante: EWMA above expanding median (thesis RegimeEW state)","EGARCH",1.13520927783652,2.18416627446678,6,7,0.444557409770153,5e-04,0.0035
+"China","ex ante: EWMA above expanding median (thesis RegimeEW state)","EGARCH-IV",1.1364512958065,2.18776553655534,7,8,0.453684077569252,0.0045,0.004
+"China","ex ante: EWMA above expanding median (thesis RegimeEW state)","TGARCH",1.13302386922407,2.18328261483082,4,6,0.429973837535757,0.0625,0.0035
+"China","ex ante: EWMA above expanding median (thesis RegimeEW state)","FIGARCH",1.13255362376406,2.24383079153275,3,9,0.40101015773209,0.236,0.095
+"China","ex ante: EWMA above expanding median (thesis RegimeEW state)","MSM",1.12030650405934,2.02295928147507,1,2,0.464198681287469,0.3515,0.189
+"China","ex ante: EWMA above expanding median (thesis RegimeEW state)","LSTM",1.12497836399768,2.01495002955063,2,1,0.470729786143218,0.2725,0.5195
+"China","ex ante: EWMA above expanding median (thesis RegimeEW state)","EWMA(0.94)",1.13965617499555,2.17767688297629,8,5,0.33446038550578,0.0545,0.019
+"China","ex ante: EWMA above expanding median (thesis RegimeEW state)","Unconditional",1.28557852364415,2.0483660828804,9,3,0.757491333928766,0,0.138
+"China","ex ante: 20-day realised variance above its trailing 500-day 90th pct","GARCH(1,1)",1.41532344142101,2.12520049986881,3,5,0.406810053943971,0.0070281124497992,0.124497991967871
+"China","ex ante: 20-day realised variance above its trailing 500-day 90th pct","EGARCH",1.43129499487448,2.10407639192284,6,2,0.444557409770153,0,0.0271084337349398
+"China","ex ante: 20-day realised variance above its trailing 500-day 90th pct","EGARCH-IV",1.43326967243062,2.10680377903657,7,4,0.453684077569252,0,0.0235943775100402
+"China","ex ante: 20-day realised variance above its trailing 500-day 90th pct","TGARCH",1.4291362544614,2.10659736943131,4,3,0.429973837535757,0.0070281124497992,0.0326305220883534
+"China","ex ante: 20-day realised variance above its trailing 500-day 90th pct","FIGARCH",1.44549080149722,2.16658615549249,8,9,0.40101015773209,0.0697791164658634,0.0943775100401606
+"China","ex ante: 20-day realised variance above its trailing 500-day 90th pct","MSM",1.35711117037535,2.13896480096581,2,7,0.464198681287469,0.310240963855422,0.0205823293172691
+"China","ex ante: 20-day realised variance above its trailing 500-day 90th pct","LSTM",1.35485084051825,2.16639861928222,1,8,0.470729786143218,0.582831325301205,0.0727911646586345
+"China","ex ante: 20-day realised variance above its trailing 500-day 90th pct","EWMA(0.94)",1.42974263401839,2.12836812036092,5,6,0.33446038550578,0.0230923694779116,0.000502008032128514
+"China","ex ante: 20-day realised variance above its trailing 500-day 90th pct","Unconditional",1.49294214143669,2.07183111515956,9,1,0.757491333928766,0,0.603915662650602
+"China","outcome-conditioned: top decile of squared return (descriptive)","GARCH(1,1)",0.975178591357394,5.99613093504226,5,4,0.406810053943971,0.001,0.0075
+"China","outcome-conditioned: top decile of squared return (descriptive)","EGARCH",0.981665610016844,6.06446551396565,6,6,0.444557409770153,0,0
+"China","outcome-conditioned: top decile of squared return (descriptive)","EGARCH-IV",0.985121306160597,6.05380536381478,8,5,0.453684077569252,0,0.027
+"China","outcome-conditioned: top decile of squared return (descriptive)","TGARCH",0.972729000283396,6.12731700426413,3,7,0.429973837535757,0.111,0
+"China","outcome-conditioned: top decile of squared return (descriptive)","FIGARCH",0.97327447772083,6.32424867625406,4,9,0.40101015773209,0.0035,0.017
+"China","outcome-conditioned: top decile of squared return (descriptive)","MSM",0.982224829384573,5.4155186367187,7,2,0.464198681287469,0.003,0.234
+"China","outcome-conditioned: top decile of squared return (descriptive)","LSTM",0.966643487476555,5.55915914231851,2,3,0.470729786143218,0.4365,5e-04
+"China","outcome-conditioned: top decile of squared return (descriptive)","EWMA(0.94)",0.96076544525513,6.25953339409917,1,8,0.33446038550578,0.445,0
+"China","outcome-conditioned: top decile of squared return (descriptive)","Unconditional",1.13255656401368,5.24157593850965,9,1,0.757491333928766,0,0.714
+"South Africa","ex ante: EWMA above expanding median (thesis RegimeEW state)","GARCH(1,1)",0.710053983796734,1.14831028378349,4,5,-0.170690872332608,0.04,0.004
+"South Africa","ex ante: EWMA above expanding median (thesis RegimeEW state)","EGARCH",0.682379168089178,1.06097123002512,3,3,-0.269920072232163,0.0695,0.005
+"South Africa","ex ante: EWMA above expanding median (thesis RegimeEW state)","EGARCH-IV",0.679006930798935,1.01143046727885,1,1,-0.263374237059709,0.521,0.9375
+"South Africa","ex ante: EWMA above expanding median (thesis RegimeEW state)","TGARCH",0.680372364150225,1.05349087711532,2,2,-0.273990158611914,0.327,0.013
+"South Africa","ex ante: EWMA above expanding median (thesis RegimeEW state)","FIGARCH",0.71309157182943,1.18182954892708,6,6,-0.129430419129972,0.002,0
+"South Africa","ex ante: EWMA above expanding median (thesis RegimeEW state)","MSM",0.711823186574371,1.09070599380415,5,4,-0.0918366931558284,0.033,0.0125
+"South Africa","ex ante: EWMA above expanding median (thesis RegimeEW state)","LSTM",0.796589325336901,1.19156315849241,8,7,0.145556857189153,0,0.006
+"South Africa","ex ante: EWMA above expanding median (thesis RegimeEW state)","EWMA(0.94)",0.726330286516958,1.20228273515037,7,8,-0.229373194825573,0.0075,0.014
+"South Africa","ex ante: EWMA above expanding median (thesis RegimeEW state)","Unconditional",0.811887521911765,1.26045864498358,9,9,0.16674700579357,0,0.008
+"South Africa","ex ante: 20-day realised variance above its trailing 500-day 90th pct","GARCH(1,1)",0.777115915603935,1.42554503065572,5,6,-0.170690872332608,0.0125391849529781,0.00679205851619645
+"South Africa","ex ante: 20-day realised variance above its trailing 500-day 90th pct","EGARCH",0.746750005295463,1.16642076466788,3,3,-0.269920072232163,0.044932079414838,0.0517241379310345
+"South Africa","ex ante: 20-day realised variance above its trailing 500-day 90th pct","EGARCH-IV",0.737333328125761,1.06643442585277,1,1,-0.263374237059709,0.771682340647858,0.896551724137931
+"South Africa","ex ante: 20-day realised variance above its trailing 500-day 90th pct","TGARCH",0.744595128807559,1.141124007843,2,2,-0.273990158611914,0.150470219435737,0.0026123301985371
+"South Africa","ex ante: 20-day realised variance above its trailing 500-day 90th pct","FIGARCH",0.782915650527448,1.51794600495027,6,7,-0.129430419129972,0,0.00679205851619645
+"South Africa","ex ante: 20-day realised variance above its trailing 500-day 90th pct","MSM",0.773001845888832,1.26372098658951,4,4,-0.0918366931558284,0.0177638453500522,0.00104493207941484
+"South Africa","ex ante: 20-day realised variance above its trailing 500-day 90th pct","LSTM",0.861534602557703,1.34760247748948,8,5,0.145556857189153,0,0.0146290491118077
+"South Africa","ex ante: 20-day realised variance above its trailing 500-day 90th pct","EWMA(0.94)",0.798187400591161,1.52362125511501,7,8,-0.229373194825573,0.0026123301985371,0.00208986415882968
+"South Africa","ex ante: 20-day realised variance above its trailing 500-day 90th pct","Unconditional",0.880754018411295,1.53950950594938,9,9,0.16674700579357,0,0.0177638453500522
+"South Africa","outcome-conditioned: top decile of squared return (descriptive)","GARCH(1,1)",0.343014982037206,4.98122099543657,5,6,-0.170690872332608,0,0
+"South Africa","outcome-conditioned: top decile of squared return (descriptive)","EGARCH",0.288503018867744,5.06332198119062,3,8,-0.269920072232163,0.043,0.0015
+"South Africa","outcome-conditioned: top decile of squared return (descriptive)","EGARCH-IV",0.286901005538498,4.94206223453601,2,5,-0.263374237059709,0.348,0.001
+"South Africa","outcome-conditioned: top decile of squared return (descriptive)","TGARCH",0.285070477954228,5.06205938937878,1,7,-0.273990158611914,0.5195,0
+"South Africa","outcome-conditioned: top decile of squared return (descriptive)","FIGARCH",0.37269656255964,4.81177635468151,6,4,-0.129430419129972,0,0
+"South Africa","outcome-conditioned: top decile of squared return (descriptive)","MSM",0.374370987630166,4.58559250970463,7,3,-0.0918366931558284,0,0.035
+"South Africa","outcome-conditioned: top decile of squared return (descriptive)","LSTM",0.504629357871393,4.29646291407823,8,1,0.145556857189153,0,0.682
+"South Africa","outcome-conditioned: top decile of squared return (descriptive)","EWMA(0.94)",0.33519998217513,5.2975646829922,4,9,-0.229373194825573,0.0895,0
+"South Africa","outcome-conditioned: top decile of squared return (descriptive)","Unconditional",0.520999097120711,4.42047790848151,9,2,0.16674700579357,0,0.2805

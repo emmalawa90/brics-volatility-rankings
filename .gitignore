@@ -1,0 +1,8 @@
+.Rhistory
+.RData
+.Rproj.user/
+*.zip
+# Licensed data: not for redistribution (see README, "Obtaining the data")
+brics_panel_clean.csv
+ohlc_panel.csv
+data_private/

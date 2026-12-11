@@ -1,0 +1,6 @@
+"Market","Spearman_QLIKE","Spearman_MAE","Best_QLIKE_sq","Best_QLIKE_demeaned","Best_MAE_sq"
+"Brazil",1,1,"EWMA(0.94)","EWMA(0.94)","EWMA(0.94)"
+"China",1,1,"MSM","MSM","EWMA(0.94)"
+"India",0.983333333333333,1,"MSM","MSM","EGARCH-IV"
+"Russia",1,1,"EGARCH-IV","EGARCH-IV","LSTM"
+"South Africa",1,1,"EGARCH-IV","EGARCH-IV","TGARCH"
