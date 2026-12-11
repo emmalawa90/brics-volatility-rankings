@@ -100,5 +100,5 @@
   [J range-based proxy finished in 1.6 min]
 
 ########## ALL DONE   [15:29:51] ##########
-Outputs in C:/Users/EmmanuelL.DUT/OneDrive - Durban University of Technology/UWC 2026/2026/final checks August 2026/R_output/faba_revision 
+Outputs in R_output/faba_revision 
 Zip that folder and send it back.
